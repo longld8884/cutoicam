@@ -1,0 +1,13 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đang quay về Tỏi Studio…</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:60px auto;padding:0 20px;text-align:center}h2{color:#ff7a00}</style></head>
+<body>
+<h2>Đang quay về Tỏi Studio…</h2>
+<p id="msg">Nếu trang không tự chuyển, hãy chắc Tỏi Studio đang chạy rồi bấm <a id="link" href="#">vào đây</a>.</p>
+<script>
+// TikTok chỉ nhận redirect https -> trang này nhận ?code=&state= rồi chuyển nguyên về Tỏi Studio trên máy.
+var dich = 'http://127.0.0.1:8111/oauth/tiktok/callback' + location.search;
+document.getElementById('link').href = dich;
+location.replace(dich);
+</script>
+</body></html>
